@@ -36,7 +36,41 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 ------------------------------------------ Document starts here ------------------------------------------
 
-## Uge 38 - 24/9
+## Uge 40 - 1/10
+
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 10-11 & 11-14
+
+**Forberedelse:** Læs op på problemanalyse og problemformulering (e-tivitet 4).
+Lav step til og med identification og verification af problemet.
+- Herunder særligt fokus på kilder der understøtter problemet.
+
+**Dagsorden:** 
+
+**Fraværende:** 
+
+**Referat:** 
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:** Læs op på problemanalyse og problemformulering (e-tivitet 4).
+Lav step til og med identification og verification af problemet.
+- Herunder særligt fokus på kilder der understøtter problemet.
+
+**Dagsorden:** 
+
+**Fraværende:** 
+
+**Referat:** 
+
+## Uge 39 - 24/9
 ### Tirsdag - Projektarbejde
 
 **Sted:** Ø28-508-2
@@ -87,7 +121,7 @@ Gruppe kontrakt og Vejleder aftale.
 
 
 
-## Uge 37 - 17/9
+## Uge 38 - 17/9
 
 ### Tirsdag - Projektarbejde
 
@@ -137,7 +171,7 @@ Vi fik svar på nogle formalier angående projekt og rapport, ellers var det et 
 
 
 
-## Uge 36 - 10/9
+## Uge 37 - 10/9
 
 ### Tirsdag - Projektarbejde
 
