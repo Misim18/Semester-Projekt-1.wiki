@@ -33,6 +33,6 @@ vejleder.
 Et gult kort varer i 3 uger, medmindre der modtages et nyt kort indenfor denne tidsperiode, så fornyes varigheden af det 
 forrige kort til at matche det nye.
 
-**Medlemmer:** Sofie, Mikail, Michael, Christian og Kevin
+**Medlemmer:** Sofie Nedergaard, Mikail Cengiz, Michael Simonsen, Christian Madsen og Kevin Petersen
 
 **Dato:** 24-09-2019
