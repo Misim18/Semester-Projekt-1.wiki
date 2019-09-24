@@ -45,8 +45,10 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Tidspunkt:** 10-11 & 11-14
 
 **Forberedelse:** Læs op på problemanalyse og problemformulering (e-tivitet 4).
+
 Lav step til og med identification og verification af problemet.
-- Herunder særligt fokus på kilder der understøtter problemet.
+
+(Herunder særligt fokus på kilder der understøtter problemet.)
 
 **Dagsorden:** 
 
@@ -61,8 +63,10 @@ Lav step til og med identification og verification af problemet.
 **Tidspunkt:** 11:00
 
 **Forberedelse:** Læs op på problemanalyse og problemformulering (e-tivitet 4).
+
 Lav step til og med identification og verification af problemet.
-- Herunder særligt fokus på kilder der understøtter problemet.
+
+(Herunder særligt fokus på kilder der understøtter problemet.)
 
 **Dagsorden:** 
 
