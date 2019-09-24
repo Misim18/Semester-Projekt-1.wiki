@@ -50,7 +50,7 @@ Lav step til og med identification og verification af problemet.
 
 (Herunder særligt fokus på kilder der understøtter problemet.)
 
-**Dagsorden:** 
+**Dagsorden:** Udarbejdelse af projektgrundlag, herunder også poster. (vær opmærksom på deadline d. 8 oktober)
 
 **Fraværende:** 
 
@@ -106,6 +106,7 @@ Efter vejleder: Resultater af Brainstorm.
 Præsentation af spil-idé. (Tænk over hvilken fase vi er i, burde vi have et spil nu?)
 
 Spørgsmål: ”Er det tilladt at lave en applikation frem for et spil? - erfaringer med dette?” 
+- I må lave hvad i vil, og "Åk ja, det er set mange gange før"
 
 Spørgsmål: ”Hvor meget skal vi tænke statistik indover projektet?”
 
