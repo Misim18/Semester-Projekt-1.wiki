@@ -13,6 +13,7 @@ Denne aftale forsøger at afklare forventningerne til samarbejdet mellem vejlede
 - Møder op til alle aftalte møder 
 - At dagsorden er lagt op på github senest kl. 16 mandag (aftenen før).     
 - Såfremt et vejledermøde ikke ønskes, aflyses dette i stedet for fremsendelse af dagsorden.
+- At alle mails mellem gruppe og vejleder har gruppens øvrige medlemmer på CC.
 
 
 **Dato:** 24-09-2019
