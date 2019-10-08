@@ -35,6 +35,85 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Referat:** 
 
 ------------------------------------------ Document starts here ------------------------------------------
+## Uge 43 - 22/10
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 10:00 - 14:00
+
+**Forberedelse:** Se tidligere projektarbejde (Uge 42)
+
+**Dagsorden:** Gennemgang af udarbejdede UML diagrammer (sketches).
+
+**Fraværende:** 
+
+**Referat:** 
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:**  
+
+**Dagsorden:** Spørgsmål til world of zuul:
+
+**Fraværende:** 
+
+**Referat:** 
+
+
+## Uge 42 - 18/10
+
+### Fredag - Projektarbejde(Hjemme)
+
+**Sted:** Discord
+
+**Tidspunkt:** 18:00
+
+**Forberedelse:** Hver person forsøger at danne overblik over koden i World Of Zuul.
+Hver person gør sig overvejelser omkring hvilke klasser/objekter der skal programmeres.
+Ligeledes skal hver person lave et demoudkast til UML-diagram, som skal uploades inden d. 18/10 kl. 18.
+
+**Dagsorden:** 
+
+**Fraværende:** 
+
+**Referat:** 
+
+
+## Uge 41 08/10
+
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 9:30 - 12:00
+
+**Forberedelse:** Ingen
+
+**Dagsorden:** Færddigørelse af Poster.
+
+**Fraværende:** 
+
+**Referat:** Se poster (?)
+
+### Tirsdag - Vejledermøde
+
+**Sted:** U145
+
+**Tidspunkt:** 8:00 - 9:30
+
+**Forberedelse:**  Poster + forberedelse på dette
+
+**Dagsorden:** Postersession
+
+**Fraværende:** 
+
+**Referat:** Vi fik en smule feedback, primært omkring afgrænsnings afsnittet som skulle nærmere ind på hvad vi IKKE vil beskæftige os med.
+
 
 ## Uge 40 - 1/10
 
