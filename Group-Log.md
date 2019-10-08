@@ -84,7 +84,7 @@ Ligeledes skal hver person lave et demoudkast til UML-diagram, som skal uploades
 **Referat:** 
 
 
-## Uge 41 08/10
+## Uge 41 - 08/10
 
 ### Tirsdag - Projektarbejde
 
