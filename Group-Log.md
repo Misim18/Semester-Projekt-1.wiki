@@ -54,11 +54,13 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Sted:** Ø28-508-2
 
-**Tidspunkt:** 11:00
+**Tidspunkt:** 12:15 (ca.)
 
 **Forberedelse:**  
 
-**Dagsorden:** Spørgsmål til world of zuul:
+**Dagsorden:** Spørgsmål til world of zuul: Hvor langt må vi bevæge os væk fra kilde koden?
+Er det muligt at arbejde med "live-input" altså at karakteren rykker sig på skærmen i samme sekund som det inputtes?
+ - og er dette for højt at sigte?
 
 **Fraværende:** 
 
