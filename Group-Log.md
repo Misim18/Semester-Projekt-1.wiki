@@ -65,7 +65,8 @@ Er det muligt at arbejde med "live-input" altså at karakteren rykker sig på sk
 **Fraværende:** 
 
 **Referat:** 
-Vi må egentlig sløjfe det meste, så længe vi bibeholder principperne.
+Svar: Vi må egentlig sløjfe det meste, så længe vi bibeholder principperne.
+svar: Lav det med 'wait on input' først, dette er den fundamentale del, alternativt skal vi sætte en tråd op til at køre sideløbende (andet semester stuff).
 Vi fik forklaring af 3 lags arkitektur, med særlig fokus på facade (controller).
 Hashmap = Array med referencer (essentially)
 Vi SKAL have en repræsentant til midtvejsevaluering.
