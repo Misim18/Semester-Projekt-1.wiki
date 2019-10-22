@@ -54,7 +54,7 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Sted:** Ø28-508-2
 
-**Tidspunkt:** 12:15 (ca.)
+**Tidspunkt:** 10:15 (ca.)
 
 **Forberedelse:**  
 
