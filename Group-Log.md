@@ -35,6 +35,37 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Referat:** 
 
 ------------------------------------------ Document starts here ------------------------------------------
+## Uge 44 - 29/10
+
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 
+
+**Forberedelse:** Intet 
+
+**Dagsorden:** Tænk koden nærmere indover world of zuul, samt uddelegering af opgaver (evt. klasser og programmer disse)?
+
+**Fraværende:** 
+
+**Referat:** 
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:**  
+
+**Dagsorden:** Findes der et dokument med formelle krav til rapporten? (sidetal, indhold, etc.)?
+
+**Fraværende:** 
+
+**Referat:** 
+
+
 ## Uge 43 - 22/10
 ### Tirsdag - Projektarbejde
 
