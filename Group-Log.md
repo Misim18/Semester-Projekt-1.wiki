@@ -47,7 +47,7 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Dagsorden:** Tænk koden nærmere indover world of zuul, samt uddelegering af opgaver (evt. klasser og programmer disse)?
 
-**Fraværende:** 
+**Fraværende:** Christian
 
 **Referat:** 
 
@@ -61,9 +61,12 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Dagsorden:** Findes der et dokument med formelle krav til rapporten? (sidetal, indhold, etc.)?
 
-**Fraværende:** 
+**Fraværende:** Christian
 
 **Referat:** 
+Overvej at sætte exits med dynamiske strukturer (liste eller...).
+Sløjf description på rooms (hvis det ikke giver mening i vores tilfælde).
+Overvej forskellige typer af rooms (med room som abstrakt super?).
 
 
 ## Uge 43 - 22/10
