@@ -65,9 +65,12 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Referat:** 
 Overvej at sætte exits med dynamiske strukturer (liste eller...).
+
 Sløjf description på rooms (hvis det ikke giver mening i vores tilfælde).
+
 Overvej forskellige typer af rooms (med room som abstrakt super?).
 
+Vedlæg UML digrammer til rapporten (Oprindeligt (udleveret), Første iteration, Anden iteration)
 
 ## Uge 43 - 22/10
 ### Tirsdag - Projektarbejde
