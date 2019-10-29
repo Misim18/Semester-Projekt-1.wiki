@@ -35,6 +35,52 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Referat:** 
 
 ------------------------------------------ Document starts here ------------------------------------------
+## Uge 45 - 5/11
+
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 
+
+**Forberedelse:** 
+Udellegering af klasser som skal kodes:
+
+Mikail: Level
+
+Sofie: Coordinate (super), Collectables(super) + herunder de 7 typer af collectables), 
+
+Kevin: Boat, Character
+
+Christian: Hostile (herunder shark måske?), Story
+
+Michael: Room (skrives totalt om)
+
+Manglende: 
+Game
+
+**Dagsorden:** 
+Hvordan går det med kodning, problemer, væsentlige beslutninger og eller afvigelser fra UML?
+
+**Fraværende:** 
+
+**Referat:** 
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:**  
+
+**Dagsorden:** 
+
+**Fraværende:** 
+
+**Referat:** 
+
+
 ## Uge 44 - 29/10
 
 ### Tirsdag - Projektarbejde
