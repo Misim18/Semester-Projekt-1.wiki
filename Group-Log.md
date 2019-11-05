@@ -70,11 +70,11 @@ Hvordan går det med kodning, problemer, væsentlige beslutninger og eller afvig
 
 **Sted:** Ø28-508-2
 
-**Tidspunkt:** 11:00
+**Tidspunkt:** Forsøgt aflyst, dog intet svar fra Erik.
 
 **Forberedelse:**  
 
-**Dagsorden:** 
+**Dagsorden:** I tilfælde af han kommer... spørg om han mener det er relevant at snakke med ham om det, ellers klør vi bare på med kode.
 
 **Fraværende:** 
 
