@@ -62,6 +62,15 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Dagsorden:** 
 
+Når der I vores projektbeskrivelse står “ Kildekoden skal som minimum udvides med […] Genstande i rummene”
+
+Skal dette så tolkes som at Room objektet skal indeholde et ”item” (Eksempelvis som en attribut).
+
+Eller er det opfyldt så længe det er muligt at samle objektet op, hvis man står i det korrekte rum?
+
+(uden at være indeholdt i Room klassen)
+
+
 **Fraværende:** 
 
 **Referat:** 
