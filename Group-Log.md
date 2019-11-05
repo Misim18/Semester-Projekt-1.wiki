@@ -51,13 +51,14 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Referat:** 
 
-### Tirsdag - Vejledermøde
+### Tirsdag - Spændende midvejs-gøgl (vi GLÆDER os!)
 
 **Sted:** Ø28-508-2
 
 **Tidspunkt:** 11:00
 
 **Forberedelse:**  
+[Midtvejs forberedelse](https://docs.google.com/document/d/1B9IbySImrHdfk31FDm9UWkDUlqs7oyFgotRW7kTGn1Y/edit)
 
 **Dagsorden:** 
 
