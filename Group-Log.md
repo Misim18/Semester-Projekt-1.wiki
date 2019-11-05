@@ -35,6 +35,36 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Referat:** 
 
 ------------------------------------------ Document starts here ------------------------------------------
+## Uge 46 - 12/11 
+
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+
+**Fraværende:** 
+
+**Referat:** 
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:**  
+
+**Dagsorden:** 
+
+**Fraværende:** 
+
+**Referat:** 
+
 ## Uge 45 - 5/11
 
 ### Tirsdag - Projektarbejde
@@ -62,6 +92,7 @@ Game
 **Dagsorden:** 
 Hvordan går det med kodning, problemer, væsentlige beslutninger og eller afvigelser fra UML?
 
+Vi skal igang med rapporten ([Link](https://docs.google.com/document/d/1537g6xkN9z9LAwfTh8hFciYl5sHjkr9Mq5EITZ6olNA/edit#heading=h.5soq1w9t4b9w))
 **Fraværende:** 
 
 **Referat:** 
