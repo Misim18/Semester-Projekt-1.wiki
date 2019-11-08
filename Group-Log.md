@@ -61,12 +61,30 @@ Scroll down till you see the dotted line containing the text "Document starts he
 [Midtvejs forberedelse](https://docs.google.com/document/d/1B9IbySImrHdfk31FDm9UWkDUlqs7oyFgotRW7kTGn1Y/edit)
 
 Christian: Ret kommentarer til engelsk.
+
 Sofie: Tag højde for colletables ikke skal kunne spawne ovenpå hinanden, ændrer south til down osv.
+
 Kevin: Implementer breath samt updatering af dette,  Tag højde for carry capacity, 
+
 Mikail: Upgrades skal rent faktisk upgradere shit (shit = breath, carry capacity og recycling) (attributter i Character)
+
 Michael: Tag højde for muligheden for indtastning af navn med mellemrum, 
 
-Det er tilladt frivilligt at tilføje cheats ;)
+Præsentationen skal omfatte 
+
+- Projektgrundlag (poster)
+
+- Krav, analyse og design
+
+- Implementering (Kørende kode)
+
+- Relateres til krav, analyse og design
+
+- Oplæg til panelet
+
+- Udpegning af problemstillinger som I især ønsker diskuteret - spørgsmål som I især ønsker svar på
+
+Ydermere er det tilladt frivilligt at tilføje cheats ;)
 
 **Dagsorden:** 
 
