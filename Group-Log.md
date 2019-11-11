@@ -97,6 +97,9 @@ Eller er det opfyldt så længe det er muligt at samle objektet op, hvis man st�
 (uden at være indeholdt i Room klassen)
 
 
+Hvorfor virker vores rooms :o 
+- med fokus på scopes
+
 **Fraværende:** 
 
 **Referat:** 
