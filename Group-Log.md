@@ -35,6 +35,54 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Referat:** 
 
 ------------------------------------------ Document starts here ------------------------------------------
+### Templates:
+
+## Uge 47 - Tirsdag 19/11
+
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 
+
+**Forberedelse:** 
+
+**Dagsorden:** 
+
+**Fraværende:** 
+
+**Referat:** 
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:**  
+
+**Dagsorden:** 
+Når der I vores projektbeskrivelse står “ Kildekoden skal som minimum udvides med […] Genstande i rummene”
+
+Skal dette så tolkes som at Room objektet skal indeholde et ”item” (Eksempelvis som en attribut).
+
+Eller er det opfyldt så længe det er muligt at samle objektet op, hvis man står i det korrekte rum?
+
+(uden at være indeholdt i Room klassen)
+
+Skal / må tekstbaseret brugerflade være indeholdt i det færdige produkt?
+
+Skal / burde vi splitte vores projekt op i flere lag?
+
+Hvordan ser et ”pænt” kode afsnit ud i en rapport? Skal koden f.eks. indeholde kommentarer?
+Skal vi undlade at sætte koden ind (som eksempelvis billede, og istedet blot referere til den som bilag?) andre fifs?
+
+
+**Fraværende:** 
+
+**Referat:** 
+
+
 ## Uge 46 - 12/11 
 
 ### Tirsdag - Projektarbejde
@@ -97,7 +145,7 @@ Eller er det opfyldt så længe det er muligt at samle objektet op, hvis man st�
 (uden at være indeholdt i Room klassen)
 
 
-Hvorfor virker vores rooms :o 
+Hvorfor virker vores rooms :o (vi fandt ud af det...)
 - med fokus på scopes
 
 **Fraværende:** 
