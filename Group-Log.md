@@ -10,15 +10,15 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Sted:** Ø28-508-2
 
-**Tidspunkt:** 
+**Tidspunkt:**
 
-**Forberedelse:** 
+**Forberedelse:**
 
-**Dagsorden:** 
+**Dagsorden:**
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 ### Tirsdag - Vejledermøde
 
@@ -26,35 +26,66 @@ Scroll down till you see the dotted line containing the text "Document starts he
 
 **Tidspunkt:** 11:00
 
-**Forberedelse:**  
+**Forberedelse:**
 
-**Dagsorden:** 
+**Dagsorden:**
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 ------------------------------------------ Document starts here ------------------------------------------
+## Uge 48
+
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 10:00
+
+**Forberedelse:**
+Tegn en udkast til hvordan spillet skal se ud grafisk (Skitse må gerne være på papir)
+Hvis overskud find ud af hvordan vi skal conventere fra ANT til maven.
+
+**Dagsorden:**
+
+**Fraværende:**
+
+**Referat:**
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:**
+
+**Dagsorden:**
+
+**Fraværende:**
+
+**Referat:**
+
 ## Uge 47 - Tirsdag 19/11
 
 ### Tirsdag - Projektarbejde
 
 **Sted:** Ø28-508-2
 
-**Tidspunkt:** 
+**Tidspunkt:**
 10:00
 
-**Forberedelse:** 
-Tegn en udkast til hvordan spillet skal se ud grafisk (Skitse må gerne være på papir)
+**Forberedelse:**
 
-**Dagsorden:** 
+**Dagsorden:**
 - Opgrader kode i fællses skab (Fix feedback)
 
-**Fraværende:** 
+**Fraværende:**
 Micheal
 
-**Referat:** 
-Feedback: 
+**Referat:**
+Feedback:
 - Forskellige Rum, Fx booat bliver et rum for sig selv. (Skulle gerne kunne indholde de forskellige objeckter fx Collectebelse og Hostile)
 - Afleverede Rapport og kode hver for sig.
 - Rapport som pdf.
@@ -63,15 +94,15 @@ Feedback:
 - En overordnet.
 - Hovedtekst skal ca. være 35 sidder. Bedre kvalitet end kvantitet. (Hiv geniale ting ud fra koden og beskriv det)
 - Hovedetekst er det eneste censor er tvunget til at læse.
-- Brug rapport control skema. 
+- Brug rapport control skema.
 - Lav noArg construckter i Coordinate.java
 - Remove static from shopping.java
 - Gentænkt om der skal oprettes ny parshershop() hver gang gotoShop() kaldes.
-- Tænkte static igennem. 
-- Game.creatRooms() Flyt dobbelt array grid ud fra creatRooms til global artribut. 
+- Tænkte static igennem.
+- Game.creatRooms() Flyt dobbelt array grid ud fra creatRooms til global artribut.
 - Sinkleton - java (Anden semester)
-- Boat arve fra Room. 
-- Hver room skal måske have hver sin beskrivelse fx. Når du er overvandet og under vandt. og måske en klippe. 
+- Boat arve fra Room.
+- Hver room skal måske have hver sin beskrivelse fx. Når du er overvandet og under vandt. og måske en klippe.
 
 Spørgsmål:
 - Ant og javaFX.
@@ -85,9 +116,9 @@ Spørgsmål:
 
 **Tidspunkt:** 11:00
 
-**Forberedelse:**  
+**Forberedelse:**
 
-**Dagsorden:** 
+**Dagsorden:**
 Når der I vores projektbeskrivelse står “ Kildekoden skal som minimum udvides med […] Genstande i rummene” Skal dette så tolkes som at Room objektet skal indeholde et ”item” (Eksempelvis som en attribut). Eller er det opfyldt så længe det er muligt at samle objektet op, hvis man står i det korrekte rum? (uden at være indeholdt i Room klassen)
 
 Skal / må tekstbaseret brugerflade være indeholdt i det færdige produkt?
@@ -98,31 +129,31 @@ Hvordan ser et ”pænt” kode afsnit ud i en rapport? Skal koden f.eks. indeho
 Skal vi undlade at sætte koden ind (som eksempelvis billede, og istedet blot referere til den som bilag?) andre fifs?
 
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 
-## Uge 46 - 12/11 
+## Uge 46 - 12/11
 
 ### Tirsdag - Fremmlægelse
 
 **Sted:** U82
 
-**Tidspunkt:** 
+**Tidspunkt:**
 08:00 - 11:30
 
-**Forberedelse:** 
+**Forberedelse:**
 Fjerne staic methoder.
 
-**Dagsorden:** 
+**Dagsorden:**
 Fremlæg projeckt.
 
-**Fraværende:** 
+**Fraværende:**
 Michael
 
-**Referat:** 
-Vi fremlagde vores projekt, det gik godt. 
+**Referat:**
+Vi fremlagde vores projekt, det gik godt.
 Feedback: vi skal ikke have så mange static methoder
 
 ### Tirsdag - Spændende midvejs-gøgl (vi GLÆDER os!)
@@ -131,20 +162,20 @@ Feedback: vi skal ikke have så mange static methoder
 
 **Tidspunkt:** 11:00
 
-**Forberedelse:**  
+**Forberedelse:**
 [Midtvejs forberedelse](https://docs.google.com/document/d/1B9IbySImrHdfk31FDm9UWkDUlqs7oyFgotRW7kTGn1Y/edit)
 
 Christian: Ret kommentarer til engelsk.
 
 Sofie: Tag højde for colletables ikke skal kunne spawne ovenpå hinanden, ændrer south til down osv.
 
-Kevin: Implementer breath samt updatering af dette,  Tag højde for carry capacity, 
+Kevin: Implementer breath samt updatering af dette,  Tag højde for carry capacity,
 
 Mikail: Upgrades skal rent faktisk upgradere shit (shit = breath, carry capacity og recycling) (attributter i Character)
 
-Michael: Tag højde for muligheden for indtastning af navn med mellemrum, 
+Michael: Tag højde for muligheden for indtastning af navn med mellemrum,
 
-Præsentationen skal omfatte 
+Præsentationen skal omfatte
 
 - Projektgrundlag (poster)
 
@@ -160,7 +191,7 @@ Præsentationen skal omfatte
 
 Ydermere er det tilladt frivilligt at tilføje cheats ;)
 
-**Dagsorden:** 
+**Dagsorden:**
 
 Når der I vores projektbeskrivelse står “ Kildekoden skal som minimum udvides med […] Genstande i rummene”
 
@@ -174,9 +205,9 @@ Eller er det opfyldt så længe det er muligt at samle objektet op, hvis man st�
 Hvorfor virker vores rooms :o (vi fandt ud af det...)
 - med fokus på scopes
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 ## Uge 45 - 5/11
 
@@ -184,14 +215,14 @@ Hvorfor virker vores rooms :o (vi fandt ud af det...)
 
 **Sted:** Ø28-508-2
 
-**Tidspunkt:** 
+**Tidspunkt:**
 
-**Forberedelse:** 
+**Forberedelse:**
 Udellegering af klasser som skal kodes:
 
 Mikail: Level
 
-Sofie: Coordinate (super), Collectables(super) + herunder de 7 typer af collectables), 
+Sofie: Coordinate (super), Collectables(super) + herunder de 7 typer af collectables),
 
 Kevin: Boat, Character
 
@@ -199,17 +230,17 @@ Christian: Hostile (herunder shark måske?), Story
 
 Michael: Room (skrives totalt om)
 
-Manglende: 
+Manglende:
 Game
 
-**Dagsorden:** 
+**Dagsorden:**
 Hvordan går det med kodning, problemer, væsentlige beslutninger og eller afvigelser fra UML?
 
 Vi skal igang med rapporten ([Link](https://docs.google.com/document/d/1537g6xkN9z9LAwfTh8hFciYl5sHjkr9Mq5EITZ6olNA/edit#heading=h.5soq1w9t4b9w))
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 ### Tirsdag - Vejledermøde
 
@@ -217,13 +248,13 @@ Vi skal igang med rapporten ([Link](https://docs.google.com/document/d/1537g6xkN
 
 **Tidspunkt:** Forsøgt aflyst, dog intet svar fra Erik.
 
-**Forberedelse:**  
+**Forberedelse:**
 
 **Dagsorden:** I tilfælde af han kommer... spørg om han mener det er relevant at snakke med ham om det, ellers klør vi bare på med kode.
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 
 ## Uge 44 - 29/10
@@ -232,15 +263,15 @@ Vi skal igang med rapporten ([Link](https://docs.google.com/document/d/1537g6xkN
 
 **Sted:** Ø28-508-2
 
-**Tidspunkt:** 
+**Tidspunkt:**
 
-**Forberedelse:** Intet 
+**Forberedelse:** Intet
 
 **Dagsorden:** Tænk koden nærmere indover world of zuul, samt uddelegering af opgaver (evt. klasser og programmer disse)?
 
 **Fraværende:** Christian
 
-**Referat:** 
+**Referat:**
 
 ### Tirsdag - Vejledermøde
 
@@ -248,13 +279,13 @@ Vi skal igang med rapporten ([Link](https://docs.google.com/document/d/1537g6xkN
 
 **Tidspunkt:** 11:00
 
-**Forberedelse:**  
+**Forberedelse:**
 
 **Dagsorden:** Findes der et dokument med formelle krav til rapporten? (sidetal, indhold, etc.)?
 
 **Fraværende:** Christian
 
-**Referat:** 
+**Referat:**
 Overvej at sætte exits med dynamiske strukturer (liste eller...).
 
 Sløjf description på rooms (hvis det ikke giver mening i vores tilfælde).
@@ -274,9 +305,9 @@ Vedlæg UML digrammer til rapporten (Oprindeligt (udleveret), Første iteration,
 
 **Dagsorden:** Gennemgang af udarbejdede UML diagrammer (sketches).
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 ### Tirsdag - Vejledermøde
 
@@ -284,15 +315,15 @@ Vedlæg UML digrammer til rapporten (Oprindeligt (udleveret), Første iteration,
 
 **Tidspunkt:** 10:15 (ca.)
 
-**Forberedelse:**  
+**Forberedelse:**
 
 **Dagsorden:** Spørgsmål til world of zuul: Hvor langt må vi bevæge os væk fra kilde koden?
 Er det muligt at arbejde med "live-input" altså at karakteren rykker sig på skærmen i samme sekund som det inputtes?
  - og er dette for højt at sigte?
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 Svar: Vi må egentlig sløjfe det meste, så længe vi bibeholder principperne.
 svar: Lav det med 'wait on input' først, dette er den fundamentale del, alternativt skal vi sætte en tråd op til at køre sideløbende (andet semester stuff).
 Vi fik forklaring af 3 lags arkitektur, med særlig fokus på facade (controller).
@@ -312,11 +343,11 @@ Vi SKAL have en repræsentant til midtvejsevaluering.
 Hver person gør sig overvejelser omkring hvilke klasser/objekter der skal programmeres.
 Ligeledes skal hver person lave et demoudkast til UML-diagram, som skal uploades inden d. 18/10 kl. 18.
 
-**Dagsorden:** 
+**Dagsorden:**
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 
 ## Uge 41 - 8/10
@@ -331,7 +362,7 @@ Ligeledes skal hver person lave et demoudkast til UML-diagram, som skal uploades
 
 **Dagsorden:** Færddigørelse af Poster.
 
-**Fraværende:** 
+**Fraværende:**
 
 **Referat:** Se poster (?)
 
@@ -345,7 +376,7 @@ Ligeledes skal hver person lave et demoudkast til UML-diagram, som skal uploades
 
 **Dagsorden:** Postersession
 
-**Fraværende:** 
+**Fraværende:**
 
 **Referat:** Vi fik en smule feedback, primært omkring afgrænsnings afsnittet som skulle nærmere ind på hvad vi IKKE vil beskæftige os med.
 
@@ -366,9 +397,9 @@ Lav step til og med identification og verification af problemet.
 
 **Dagsorden:** Udarbejdelse af projektgrundlag, herunder også poster. (vær opmærksom på deadline d. 8 oktober)
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 ### Tirsdag - Vejledermøde
 
@@ -382,11 +413,11 @@ Lav step til og med identification og verification af problemet.
 
 (Herunder særligt fokus på kilder der understøtter problemet.)
 
-**Dagsorden:** 
+**Dagsorden:**
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 ## Uge 39 - 24/9
 ### Tirsdag - Projektarbejde
@@ -397,15 +428,15 @@ Lav step til og med identification og verification af problemet.
 
 **Forberedelse:** Brainstorm videre på Dykkerspil (Pending Name)
 
-**Dagsorden:** 
+**Dagsorden:**
 
 Inden vejleder: Gruppe kontrakt, Vejleder aftale.
 
 Efter vejleder: Resultater af Brainstorm.
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 ### Tirsdag - Vejledermøde
 
@@ -413,13 +444,13 @@ Efter vejleder: Resultater af Brainstorm.
 
 **Tidspunkt:** 11:00
 
-**Forberedelse:** 
+**Forberedelse:**
 
 **Dagsorden:** Præsentation af spil-idé
 
 Præsentation af spil-idé. (Tænk over hvilken fase vi er i, burde vi have et spil nu?)
 
-Spørgsmål: ”Er det tilladt at lave en applikation frem for et spil? - erfaringer med dette?” 
+Spørgsmål: ”Er det tilladt at lave en applikation frem for et spil? - erfaringer med dette?”
 - I må lave hvad i vil, og "Åk ja, det er set mange gange før"
 
 Spørgsmål: ”Hvor meget skal vi tænke statistik indover projektet?”
@@ -434,9 +465,9 @@ Gruppe kontrakt og Vejleder aftale.
 
 - Små rettelser, tilpasses snarest muligt. Derefter godkendt.
 
-**Fraværende:** 
+**Fraværende:**
 
-**Referat:** 
+**Referat:**
 
 
 
@@ -454,21 +485,21 @@ Gruppe kontrakt og Vejleder aftale.
 
 **Fraværende:** Ingen
 
-**Referat:** 
+**Referat:**
 
 Vi fik sat de første ord på både gruppe kontrakt samt vejlederaftale.
 
-Vi brainstormede på samtlige 17 FN verdensmål, og er som udgangspunkt kommet frem til, 
+Vi brainstormede på samtlige 17 FN verdensmål, og er som udgangspunkt kommet frem til,
 
-at det skal handle om forurening i havene. Dertil er den første idé et spil med en lille dykker, 
+at det skal handle om forurening i havene. Dertil er den første idé et spil med en lille dykker,
 
-som samler plastik op og gradvist får gjort havet renere, dette vil være synligt for spilleren 
+som samler plastik op og gradvist får gjort havet renere, dette vil være synligt for spilleren
 
-i form af flere fisk, samt en mere blålig farve på vandet. Vi snakkede om muligheden for 
+i form af flere fisk, samt en mere blålig farve på vandet. Vi snakkede om muligheden for
 
-at tjene penge i spillet ved at sælge plastik (evt. til genbrug?) som kunne bruges til at opgradere ens karakter, 
+at tjene penge i spillet ved at sælge plastik (evt. til genbrug?) som kunne bruges til at opgradere ens karakter,
 
-f.eks. at kunne samle flere stykker plastik op på én gang, and kunne holde vejret længere under vand, 
+f.eks. at kunne samle flere stykker plastik op på én gang, and kunne holde vejret længere under vand,
 
 at kunne svømme/dykke hurtigere etc.
 
@@ -504,17 +535,17 @@ Vi fik svar på nogle formalier angående projekt og rapport, ellers var det et 
 
 **Fraværende:** Ingen
 
-**Referat:** 
+**Referat:**
 
 Vi er i vid udstrækning enige om en endelig karakter på noget i nærheden af et 10 tal.
 
-Vi er ydermere blevet enige om at tirsdag som udgangspunkt hedder 10-14. Det vil altså sige at vi mødes 1 time før vejleder mødet og 
+Vi er ydermere blevet enige om at tirsdag som udgangspunkt hedder 10-14. Det vil altså sige at vi mødes 1 time før vejleder mødet og
 
-briefer hinanden internt inden vejledermødet, samt arbejder minimum 3 timer efter mødets afslutning. 
+briefer hinanden internt inden vejledermødet, samt arbejder minimum 3 timer efter mødets afslutning.
 
 Derudover er der en forståelse for at der også ydes noget indsats hjemmefra.
 
-Som udgangspunkt er der enighed om at skrive i LaTeX, der er dog lidt tvivl om det er tiden værd. Der er aftalt at oprette en Discord, 
+Som udgangspunkt er der enighed om at skrive i LaTeX, der er dog lidt tvivl om det er tiden værd. Der er aftalt at oprette en Discord,
 
 Et Overleaf dokument samt en GitHub for gruppen.
 
@@ -526,10 +557,10 @@ Et Overleaf dokument samt en GitHub for gruppen.
 
 **Forberedelse:** Læs projektoplæg
 
-**Dagsorden:** 
+**Dagsorden:**
 
 **Fraværende:** Ingen
 
-**Referat:** 
+**Referat:**
 
 Indledende til projektet.
