@@ -35,8 +35,6 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Referat:** 
 
 ------------------------------------------ Document starts here ------------------------------------------
-### Templates:
-
 ## Uge 47 - Tirsdag 19/11
 
 ### Tirsdag - Projektarbejde
@@ -44,14 +42,42 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Sted:** Ø28-508-2
 
 **Tidspunkt:** 
+10:00
 
 **Forberedelse:** 
+Tegn en udkast til hvordan spillet skal se ud grafisk (Skitse må gerne være på papir)
 
 **Dagsorden:** 
+- Opgrader kode i fællses skab (Fix feedback)
 
 **Fraværende:** 
+Micheal
 
 **Referat:** 
+Feedback: 
+- Forskellige Rum, Fx booat bliver et rum for sig selv. (Skulle gerne kunne indholde de forskellige objeckter fx Collectebelse og Hostile)
+- Afleverede Rapport og kode hver for sig.
+- Rapport som pdf.
+- Exported zip fra netbeans i stedet.
+- Starte nummeringeren efter inholdfortegnelsen.
+- En overordnet.
+- Hovedtekst skal ca. være 35 sidder. Bedre kvalitet end kvantitet. (Hiv geniale ting ud fra koden og beskriv det)
+- Hovedetekst er det eneste censor er tvunget til at læse.
+- Brug rapport control skema. 
+- Lav noArg construckter i Coordinate.java
+- Remove static from shopping.java
+- Gentænkt om der skal oprettes ny parshershop() hver gang gotoShop() kaldes.
+- Tænkte static igennem. 
+- Game.creatRooms() Flyt dobbelt array grid ud fra creatRooms til global artribut. 
+- Sinkleton - java (Anden semester)
+- Boat arve fra Room. 
+- Hver room skal måske have hver sin beskrivelse fx. Når du er overvandet og under vandt. og måske en klippe. 
+
+Spørgsmål:
+- Ant og javaFX.
+- Hvad skal indholdes i de 35 sidders rapport.
+- Hvor skal vi formatere koden.
+
 
 ### Tirsdag - Vejledermøde
 
@@ -79,19 +105,25 @@ Skal vi undlade at sætte koden ind (som eksempelvis billede, og istedet blot re
 
 ## Uge 46 - 12/11 
 
-### Tirsdag - Projektarbejde
+### Tirsdag - Fremmlægelse
 
-**Sted:** Ø28-508-2
+**Sted:** U82
 
 **Tidspunkt:** 
+08:00 - 11:30
 
 **Forberedelse:** 
+Fjerne staic methoder.
 
 **Dagsorden:** 
+Fremlæg projeckt.
 
 **Fraværende:** 
+Michael
 
 **Referat:** 
+Vi fremlagde vores projekt, det gik godt. 
+Feedback: vi skal ikke have så mange static methoder
 
 ### Tirsdag - Spændende midvejs-gøgl (vi GLÆDER os!)
 
