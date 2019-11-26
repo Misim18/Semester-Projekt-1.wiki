@@ -35,6 +35,60 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Referat:**
 
 ------------------------------------------ Document starts here ------------------------------------------
+## Uge 49
+
+### Tirsdag - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:**
+
+**Forberedelse:**
+
+**Dagsorden:**
+Game title: OceanCleaner
+
+Game: Grid (full initially), Movement (both UI buttons and keybindings), Inventory, Life, Current Level, Quit. 
+Shop: Upgrade buttons, upgrade descriptions, next level button, upgrades available (counter), Sassy Captain.
+Sprites: Player(googles, snorkel, svømmefødder, bag-of-holding), Shark (+ flip), Boat, Collectables (Food Wrapper, Plastic Straw, Plastic utensils (crossed knife + spork), Plastic Bottle, Plastic Bottle Cap, Plastic Bag, Plastic Lid, Plastic Cup + Plastic Plate), (cute) Captain. 
+
+Nice to have: 
+save & load
+Grid is shown "locally" dvs. du kan kun se det der er omkring din karakter
+Current som flytter collectables 
+more (stat screen from shop)
+current upgrade lvl
+Pop-up captain during gameplay (evt. når du er på boat location)
+Upgrade player sprite based on upgrades
+Arrows on movement keys, potentially Unicode emojis?
+Sprite: Upgrade sprites bag
+Altertive sprites for at undgå repetitiveness.
+Shark warning sprite + code til at facilitere dette.
+Grid elements getting darker as you delve deeper.
+
+Michael: Items med flere typer roller individuelt...
+Sofie: Sprites påbegyndes...
+
+
+**Fraværende:**
+
+**Referat:**
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:**
+
+**Dagsorden:**
+
+**Fraværende:**
+
+**Referat:**
+
+
 ## Uge 48
 
 ### Tirsdag - Projektarbejde
