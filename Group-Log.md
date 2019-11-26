@@ -72,6 +72,11 @@ Michael: Items med flere typer roller individuelt...
 
 Sofie: Sprites påbegyndes...
 
+Kevin: UI Layout påbegyndes...
+
+Christian: UI controller påbegyndes...
+
+Opgaver:  
 
 **Fraværende:**
 
@@ -92,7 +97,7 @@ Sofie: Sprites påbegyndes...
 **Referat:**
 
 
-## Uge 48
+## Uge 48 - 26/11
 
 ### Tirsdag - Projektarbejde
 
@@ -108,6 +113,8 @@ Hvis overskud find ud af hvordan vi skal conventere fra ANT til maven.
 
 **Fraværende:**
 
+- Mikail
+
 **Referat:**
 
 ### Tirsdag - Vejledermøde
@@ -121,6 +128,8 @@ Hvis overskud find ud af hvordan vi skal conventere fra ANT til maven.
 **Dagsorden:**
 
 **Fraværende:**
+
+-Mikail
 
 **Referat:**
 
