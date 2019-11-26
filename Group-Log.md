@@ -66,6 +66,7 @@ Nice to have:
 - Shark warning sprite + code til at facilitere dette.
 - Grid elements getting darker as you delve deeper.
 - Inventory in block grid.
+- Movement UI knapper bliver grå ved blokeret vej.
 
 Michael: Items med flere typer roller individuelt...
 
