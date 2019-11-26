@@ -48,9 +48,9 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Dagsorden:**
 Game title: OceanCleaner
 
-Game: Grid (full initially), Movement (both UI buttons and keybindings), Inventory, Life, Current Level, Quit. 
-Shop: Upgrade buttons, upgrade descriptions, next level button, upgrades available (counter), Sassy Captain.
-Sprites: Player(googles, snorkel, svømmefødder, bag-of-holding), Shark (+ flip), Boat, Collectables (Food Wrapper, Plastic Straw, Plastic utensils (crossed knife + spork), Plastic Bottle, Plastic Bottle Cap, Plastic Bag, Plastic Lid, Plastic Cup + Plastic Plate), (cute) Captain. 
+- Game: Grid (full initially), Movement (both UI buttons and keybindings), Inventory, Life, Current Level, Quit. 
+- Shop: Upgrade buttons, upgrade descriptions, next level button, upgrades available (counter), Sassy Captain.
+- Sprites: Player(googles, snorkel, svømmefødder, bag-of-holding), Shark (+ flip), Boat, Collectables (Food Wrapper, Plastic Straw, Plastic utensils (crossed knife + spork), Plastic Bottle, Plastic Bottle Cap, Plastic Bag, Plastic Lid, Plastic Cup + Plastic Plate), (cute) Captain. 
 
 Nice to have: 
 - save & load
