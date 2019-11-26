@@ -65,6 +65,7 @@ Nice to have:
 - Altertive sprites for at undgå repetitiveness.
 - Shark warning sprite + code til at facilitere dette.
 - Grid elements getting darker as you delve deeper.
+- Inventory in block grid.
 
 Michael: Items med flere typer roller individuelt...
 
