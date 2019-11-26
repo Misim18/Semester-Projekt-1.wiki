@@ -46,11 +46,11 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Forberedelse:**
 
 **Dagsorden:**
-Game title: OceanCleaner
+Game title: OceanCleaner (iteration 1, don't fuck with pane - 1280 x 800)
 
 - Game: Grid (full initially), Movement (both UI buttons and keybindings), Inventory, Life, Current Level, Quit. 
 - Shop: Upgrade buttons, upgrade descriptions, next level button, upgrades available (counter), Sassy Captain.
-- Sprites: Player(googles, snorkel, svømmefødder, bag-of-holding), Shark (+ flip), Boat, Collectables (Food Wrapper, Plastic Straw, Plastic utensils (crossed knife + spork), Plastic Bottle, Plastic Bottle Cap, Plastic Bag, Plastic Lid, Plastic Cup + Plastic Plate), (cute) Captain. 
+- Sprites: Player(googles, snorkel, svømmefødder, bag-of-holding), Shark (+ flip), Boat, Collectables (Food Wrapper, Plastic Straw, Plastic utensils (crossed knife + spork), Plastic Bottle, Plastic Bottle Cap, Plastic Bag, Plastic Lid, Plastic Cup + Plastic Plate), (cute) Captain & hen's speech bubble. 
 
 Nice to have: 
 - save & load
