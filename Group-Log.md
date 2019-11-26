@@ -79,35 +79,35 @@ Hvis overskud find ud af hvordan vi skal conventere fra ANT til maven.
 **Forberedelse:**
 
 **Dagsorden:**
-- Opgrader kode i fællses skab (Fix feedback)
+- Opgrader kode i fællseskab (Fix feedback)
 
 **Fraværende:**
-Micheal
+Michael
 
 **Referat:**
 Feedback:
-- Forskellige Rum, Fx booat bliver et rum for sig selv. (Skulle gerne kunne indholde de forskellige objeckter fx Collectebelse og Hostile)
+- Forskellige Rum, Fx boat bliver et rum for sig selv. (Skulle gerne kunne indholde de forskellige objekter fx Collectables og Hostile)
 - Afleverede Rapport og kode hver for sig.
 - Rapport som pdf.
 - Exported zip fra netbeans i stedet.
 - Starte nummeringeren efter inholdfortegnelsen.
-- En overordnet.
+- En overordnet. (?)
 - Hovedtekst skal ca. være 35 sidder. Bedre kvalitet end kvantitet. (Hiv geniale ting ud fra koden og beskriv det)
-- Hovedetekst er det eneste censor er tvunget til at læse.
+- Hovedtekst er det eneste censor er tvunget til at læse.
 - Brug rapport control skema.
-- Lav noArg construckter i Coordinate.java
-- Remove static from shopping.java
-- Gentænkt om der skal oprettes ny parshershop() hver gang gotoShop() kaldes.
-- Tænkte static igennem.
-- Game.creatRooms() Flyt dobbelt array grid ud fra creatRooms til global artribut.
+- Lav noArg constructor i Coordinate.java (why?)
+- Remove static from shopping.java (again... why?)
+- Gentænkt om der skal oprettes ny parshershop() hver gang gotoShop() kaldes. 
+- Tænke static igennem.
+- Game.createRooms() Flyt dobbelt array grid ud fra createRooms til global attribut. (WHYY? <- i all caps)
 - Sinkleton - java (Anden semester)
 - Boat arve fra Room.
-- Hver room skal måske have hver sin beskrivelse fx. Når du er overvandet og under vandt. og måske en klippe.
+- Hver room skal måske have hver sin beskrivelse fx. Når du er overvandet og under vandt. og måske en klippe. (The middle of the ocean... Literally)
 
 Spørgsmål:
 - Ant og javaFX.
 - Hvad skal indholdes i de 35 sidders rapport.
-- Hvor skal vi formatere koden.
+- Hvordan skal vi formatere koden.
 
 
 ### Tirsdag - Vejledermøde
