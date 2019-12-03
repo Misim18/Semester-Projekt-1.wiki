@@ -35,6 +35,23 @@ Scroll down till you see the dotted line containing the text "Document starts he
 **Referat:**
 
 ------------------------------------------ Document starts here ------------------------------------------
+## Uge 50
+
+### Tirsdag - Vejledermøde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:** 11:00
+
+**Forberedelse:**
+
+**Dagsorden:**
+Hvorfor skal det være en var og ikke en string (i for loop for boat inventory)
+
+**Fraværende:**
+
+**Referat:**
+
 ## Uge 49
 
 ### **TBA** - Projektarbejde
