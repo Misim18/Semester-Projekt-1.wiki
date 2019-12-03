@@ -37,6 +37,33 @@ Scroll down till you see the dotted line containing the text "Document starts he
 ------------------------------------------ Document starts here ------------------------------------------
 ## Uge 49
 
+### **TBA** - Projektarbejde
+
+**Sted:** Ø28-508-2
+
+**Tidspunkt:**
+
+**Forberedelse:**
+
+**Dagsorden:**
+ 
+Mikail: Save & load
+
+Michael: hashmap to store data concercing what was picked up
+
+Sofie: Sprites...
+
+Kevin: UI Layout fortsættes...
+
+Christian: UI controller fortsættes...
+
+Opgaver:  
+
+**Fraværende:**
+
+**Referat:**
+
+
 ### Tirsdag - Projektarbejde
 
 **Sted:** Ø28-508-2
